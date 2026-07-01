@@ -1,0 +1,89 @@
+html {
+  overflow-y: scroll; 
+}
+
+body {
+  background-color: white;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+#Kopf {
+   color: blue;
+   font-family: Arial;
+   font-size: 10;
+   display: flex;
+   flex-direction: row;
+   justify-content: space-around;
+   background-color: orange;
+
+}
+#Kategorien {
+    position: absolute;
+    left: 1100px;
+    top: 50px;
+    font-family: Cambria;
+    
+
+}
+#Rabatt {
+    display: flex;
+    gap: 200px;
+}
+
+
+#Rabatt {
+    position: absolute;
+    top: 100px;
+    left: 0;
+    width: 100%;
+    overflow: hidden; 
+    display: flex;     
+    gap: 300px;        
+}
+
+.Bewegung { 
+    color: rgb(0, 225, 255);
+    font-size: 15px;
+    white-space: nowrap; 
+    margin: 0;           
+    
+
+    animation: laufband 20s linear infinite; 
+}
+
+@keyframes laufband {
+    from {
+
+        transform: translateX(-100%); 
+    }
+    to {
+   
+        transform: translateX(100vw); 
+    }
+}
+
+footer {
+    position: absolute;
+    bottom: 50px;
+
+}
+#Logo {
+  border-radius: 50%;
+}
+
+
+main{
+  position: absolute;
+  font-family: Georgia;
+  top: 150px;
+  z-index: 5;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  row-gap: 40px;    
+  column-gap: 15px;
+  flex-wrap: wrap;
+}
