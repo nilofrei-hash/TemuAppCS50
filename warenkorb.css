@@ -1,0 +1,16 @@
+body{
+    background-color: rgb(0, 255, 195);
+
+}
+
+#Zurück{
+    font-family: cambria;
+    font-size: 30px;
+    color: orange;
+}
+#Warenkorb {
+    display: flex;
+    flex-direction:  column;
+    justify-content: center;
+
+}
